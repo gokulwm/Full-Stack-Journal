@@ -1,0 +1,21 @@
+.header{
+    text-align: center;
+}
+
+.image{
+    text-align: center;
+}
+.image-box img {
+    width: 500px;
+    max-width: 100%;
+    height: auto;
+    border-radius: 8px;
+    transition: transform 0.3s ease, box-shadow 0.3s ease;
+}
+
+/* Hover state */
+.image-box img:hover {
+    transform: scale(1.03); /* Zooms in by 3% */
+    box-shadow: 0 10px 20px rgba(0, 0, 0, 0.2); /* Adds depth */
+    cursor: pointer;
+}
